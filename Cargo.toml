@@ -1,0 +1,32 @@
+[package]
+name = "lwbc"
+version = "0.9.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Compact implementations of small block ciphers (SPECK, SIMON, SIMECK)"
+license = "MIT"
+authors = ["Frank Denis <github@pureftpd.org>"]
+repository = "https://github.com/jedisct1/rust-lwbc"
+homepage = "https://github.com/jedisct1/rust-lwbc"
+documentation = "https://docs.rs/lwbc"
+readme = "README.md"
+keywords = ["cryptography", "cipher", "speck", "simon", "encryption"]
+categories = ["cryptography", "no-std::no-alloc"]
+
+[lib]
+name = "lwbc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lwbc-demo"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+opt-level = 3
