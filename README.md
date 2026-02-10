@@ -2,7 +2,7 @@
 
 Rust implementations of the SPECK, SIMON, and SIMECK block cipher families.
 
-These are small block ciphers (32-bit and 64-bit blocks) designed by the NSA and academic researchers. While often marketed for constrained environments, small block ciphers have broader applications:
+These are small block ciphers (32-bit to 96-bit blocks) designed by the NSA and academic researchers. While often marketed for constrained environments, small block ciphers have broader applications:
 
 - Encrypting counters - Hide sequential patterns in counter-based systems (packet numbers, sequence IDs)
 - Short identifier encryption - Encrypt user IDs, order numbers, or database keys without size expansion
