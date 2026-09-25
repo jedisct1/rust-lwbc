@@ -3,14 +3,14 @@ name = "lwbc"
 version = "0.9.1"
 edition = "2024"
 rust-version = "1.85"
-description = "Compact implementations of small block ciphers (SPECK, SIMON, SIMECK)"
+description = "SPECK, SIMON, and SIMECK lightweight block ciphers for small-block encryption in pure Rust without allocation"
 license = "MIT"
 authors = ["Frank Denis <github@pureftpd.org>"]
 repository = "https://github.com/jedisct1/rust-lwbc"
 homepage = "https://github.com/jedisct1/rust-lwbc"
 documentation = "https://docs.rs/lwbc"
 readme = "README.md"
-keywords = ["cryptography", "cipher", "speck", "simon", "encryption"]
+keywords = ["cipher", "speck", "simon", "simeck", "encryption"]
 categories = ["cryptography", "no-std::no-alloc"]
 
 [lib]
