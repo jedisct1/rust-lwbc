@@ -7,7 +7,6 @@ description = "SPECK, SIMON, and SIMECK lightweight block ciphers for small-bloc
 license = "MIT"
 authors = ["Frank Denis <github@pureftpd.org>"]
 repository = "https://github.com/jedisct1/rust-lwbc"
-homepage = "https://github.com/jedisct1/rust-lwbc"
 documentation = "https://docs.rs/lwbc"
 readme = "README.md"
 keywords = ["cipher", "speck", "simon", "simeck", "encryption"]
