@@ -11,6 +11,7 @@ documentation = "https://docs.rs/lwbc"
 readme = "README.md"
 keywords = ["cipher", "speck", "simon", "simeck", "encryption"]
 categories = ["cryptography", "no-std::no-alloc"]
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [lib]
 name = "lwbc"
